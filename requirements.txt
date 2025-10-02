@@ -1,0 +1,16 @@
+# Core
+numpy
+torch
+torchvision
+
+# 3D
+open3d
+trimesh
+
+# Vision
+opencv-python
+transformers
+
+# Utils
+tqdm
+matplotlib

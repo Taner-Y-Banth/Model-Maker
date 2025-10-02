@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Output
+data/gaussian_output/*.ply
+data/gaussian_output/*.obj
+data/gaussian_output/*.mp4
+
+# Input
+data/input/*.mp4
+data/input/frames
+
+# OS
+.DS_Store
